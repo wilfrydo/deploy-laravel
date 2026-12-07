@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Laravel
+belajar-laravel/vendor/
+belajar-laravel/node_modules/
+belajar-laravel/.env
+belajar-laravel/.env.backup
+belajar-laravel/public/hot
+belajar-laravel/public/storage
+belajar-laravel/public/build
+belajar-laravel/.phpunit.result.cache
+belajar-laravel/npm-debug.log
+belajar-laravel/yarn-error.log
